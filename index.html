@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siarhei Svirski — Lead Software Engineer &amp; Solution Architect</title>
+  <meta name="description" content="Portfolio of Siarhei Svirski, Lead Software Engineer and Solution Architect with 14 years of experience building scalable enterprise systems on .NET and AWS.">
+  <meta name="author" content="Siarhei Svirski">
+  <meta name="theme-color" content="#0b1020">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Siarhei Svirski — Lead Software Engineer &amp; Solution Architect">
+  <meta property="og:description" content="14 years of experience architecting, designing and delivering scalable enterprise solutions on .NET and AWS.">
+  <meta property="og:image" content="assets/avatar.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var stored = localStorage.getItem('theme');
+        var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Siarhei Svirski — home">
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span class="brand-text">Siarhei Svirski</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <a class="btn btn-small btn-primary header-cv" href="assets/Siarhei-Svirski-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Lead Software Engineer &amp; Solution Architect</p>
+          <h1 id="hero-title">I'm <span class="gradient-text">Siarhei Svirski</span>,<br>building reliable, scalable enterprise systems.</h1>
+          <p class="lead">
+            Lead Software Engineer and Solution Architect with 14 years of professional industry experience
+            architecting, designing and delivering scalable enterprise solutions — with deep expertise in the
+            .NET ecosystem, cloud infrastructure on AWS, and a strong passion for AI-augmented software development.
+          </p>
+          <p class="meta-line">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+            Minsk, Belarus (UTC+3) · Remote / Hybrid
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              Explore my work
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="hero-links" aria-label="Profiles">
+            <li>
+              <a href="https://www.linkedin.com/in/sergey-katzuo-svirsky" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6.5 0H13v1.7h.05c.49-.9 1.69-1.85 3.48-1.85 3.72 0 4.4 2.36 4.4 5.44V21h-4v-5.9c0-1.4-.03-3.2-2-3.2-2 0-2.3 1.53-2.3 3.1V21h-4V9Z" fill="currentColor"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Katzuo" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:svirski.siarhei@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="portrait-ring">
+            <img class="portrait" src="assets/avatar.png" alt="" width="150" height="150">
+          </div>
+          <div class="float-card float-card-1">
+            <span class="float-label">Experience</span>
+            <strong>14 years</strong>
+          </div>
+          <div class="float-card float-card-2">
+            <span class="float-label">Focus</span>
+            <strong>.NET · AWS · Architecture</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="stats" aria-label="Career highlights">
+          <li><strong>14+</strong><span>Years in software engineering</span></li>
+          <li><strong>8</strong><span>Major enterprise projects delivered</span></li>
+          <li><strong>40%</strong><span>Faster build &amp; delivery with GitHub Actions</span></li>
+          <li><strong>25%</strong><span>Annual AWS cost reduction</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">About</p>
+          <h2 id="about-title">Technical leader with a builder's mindset</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I'm a Lead Software Engineer and Solution Architect with <strong>14 years of professional industry
+              experience</strong> architecting, designing and delivering scalable enterprise solutions. I combine
+              hands-on backend development and microservices architecture with cloud infrastructure such as AWS,
+              complemented by full-stack experience.
+            </p>
+            <p>
+              I've led and mentored engineering teams, driven technical direction and architectural decisions, and
+              translated business requirements into technical solutions that align with business goals and cost
+              targets. I'm self-motivated, passionate about building highly available, performant systems and their
+              optimization, and I love digging into new technologies, tools and frameworks.
+            </p>
+            <p>
+              Lately I've been deeply engaged in <strong>AI-augmented software development</strong> — applying
+              spec-driven workflows and AI coding partners (Claude Code, OpenSpec, Spec Kit, RAG) to accelerate
+              delivery and build tooling for the whole team.
+            </p>
+          </div>
+          <aside class="about-card reveal" aria-label="Core competencies">
+            <h3>Core competencies</h3>
+            <ul class="competency-list">
+              <li>.NET Application Development</li>
+              <li>System Architecture &amp; Design</li>
+              <li>Code Review &amp; Technical Mentoring</li>
+              <li>Performance Optimization &amp; Scalability</li>
+            </ul>
+            <div class="mini-facts">
+              <div>
+                <span class="mini-label">Education</span>
+                <span>M.Sc., BSUIR — 2013</span>
+              </div>
+              <div>
+                <span class="mini-label">Based in</span>
+                <span>Minsk, Belarus (UTC+3)</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Skills</p>
+          <h2 id="skills-title">Tools and technologies I work with</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3>Languages &amp; Platforms</h3>
+            <ul class="chips">
+              <li>.NET</li><li>.NET (legacy)</li><li>C#</li><li>TypeScript</li><li>JavaScript</li><li>Python Scripting</li><li>PowerShell</li><li>Bash Scripting</li><li>HTML/CSS</li><li>LESS</li><li>T-SQL</li><li>SQL</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Frameworks</h3>
+            <ul class="chips">
+              <li>ASP.NET Core</li><li>ASP.NET MVC (legacy)</li><li>ASP.NET Web API (legacy)</li><li>React</li><li>Angular</li><li>AngularJS</li><li>Knockout</li><li>xUnit</li><li>NUnit</li><li>MSTest</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Databases</h3>
+            <ul class="chips">
+              <li>PostgreSQL</li><li>SQL Server</li><li>Snowflake</li><li>Amazon Redshift</li><li>Redis</li><li>Amazon DynamoDB</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Cloud &amp; DevOps</h3>
+            <ul class="chips">
+              <li>AWS</li><li>Terraform</li><li>Docker</li><li>Docker Compose</li><li>GitHub Actions</li><li>TeamCity</li><li>Makefile</li><li>SharePoint</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Auth &amp; Security</h3>
+            <ul class="chips">
+              <li>SAML2</li><li>OAuth 2.0</li><li>OIDC</li><li>IAM policies</li><li>Multi-tenant isolation</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3>AI Productivity Tools</h3>
+            <ul class="chips">
+              <li>Claude Code</li><li>Claude Skills</li><li>OpenSpec</li><li>GitHub Spec Kit</li><li>GitHub Copilot</li><li>OpenLLM</li><li>RAG</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Selected work</p>
+          <h2 id="projects-title">Recent and major projects</h2>
+          <p class="section-lead">A selection of enterprise initiatives I've led and architected — from legacy modernization and cloud cost optimization to schema-driven UI frameworks and zero-downtime database migrations.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-index">01</span>
+              <div>
+                <h3>Developer Productivity Toolkit <span class="badge">Internal initiative</span></h3>
+                <p class="project-meta">Lead Software Engineer · May 2026 – Present</p>
+              </div>
+            </div>
+            <p class="project-desc">
+              A suite of lightweight productivity tools tailored to the day-to-day needs of the development team,
+              closing gaps left by standard tooling and streamlining personal workflows. The project pioneered an
+              AI-assisted workflow combining OpenSpec and Spec Kit for specification-driven design with Claude Code
+              as an AI coding partner.
+            </p>
+            <ul class="achievements">
+              <li>Identified recurring developer pain points and designed a set of lightweight productivity tools matching team needs.</li>
+              <li>Applied specification-driven development with OpenSpec and Spec Kit, turning each need into a clear spec before implementation.</li>
+              <li>Leveraged Claude Code as an AI pair programmer across design and implementation, markedly accelerating delivery.</li>
+              <li>Shipped 4 core tools — Python TUI applications and TypeScript/React tools — adopted by 3 developers in their daily workflows.</li>
+              <li>Created Claude skills for bash, Python and PowerShell scripting, codifying team-wide instructions for creation and validation.</li>
+              <li>Prototyped a RAG-based tool on OpenLLM with a lightweight model for AI-assisted work with local education materials (ongoing PoC).</li>
+            </ul>
+            <ul class="chips chips-sm">
+              <li>Python</li><li>TUI</li><li>TypeScript</li><li>React</li><li>Claude Code</li><li>OpenSpec</li><li>Spec Kit</li><li>RAG</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-index">02</span>
+              <div>
+                <h3>Multi-Tenant SaaS Modernization: Intelligent Content Hub</h3>
+                <p class="project-meta">Lead Software Engineer · Jan 2026 – Present</p>
+              </div>
+            </div>
+            <p class="project-desc">
+              A centralized, multi-tenant SaaS platform designed as an intelligent content hub and knowledge repository
+              for employees, partners and distributors — a comprehensive modernization of a legacy enterprise
+              application from .NET Framework 4.7.2 (ASP.NET MVC 5) to modern .NET 8.0.
+            </p>
+            <ul class="achievements">
+              <li>Migrated a legacy .NET Framework application to .NET 8 using a phased approach, ensuring zero disruption.</li>
+              <li>Reduced migration effort by delegating selected steps to Claude Code with Claude Skills and planning mode.</li>
+              <li>Redesigned and refactored legacy modules — including request pipelines — for compatibility with .NET 8 and modern NuGet packages.</li>
+              <li>Redesigned Terraform (IaC) modules, enabling cloud deployment of new .NET 8 services as part of the phased migration.</li>
+              <li>Expanded test coverage with unit tests, reducing manual QA effort and accelerating release cycles.</li>
+            </ul>
+            <ul class="chips chips-sm">
+              <li>.NET 8</li><li>.NET Framework</li><li>ASP.NET MVC 5</li><li>Terraform</li><li>AWS</li><li>GitHub Actions</li><li>Claude Code</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-index">03</span>
+              <div>
+                <h3>Administrative Automation &amp; Enterprise Monitoring Suite</h3>
+                <p class="project-meta">Lead Software Engineer / DevOps Engineer · Sep 2025 – Jan 2026</p>
+              </div>
+            </div>
+            <p class="project-desc">
+              A suite of automation and monitoring solutions streamlining enterprise operations: identity lifecycle
+              management, infrastructure provisioning automation and real-time security event processing. Built on
+              AWS with a Python backend and Terraform, processing thousands of events daily with sub-second latency.
+            </p>
+            <ul class="achievements">
+              <li>Architected and designed operations automation and monitoring solutions using Terraform.</li>
+              <li>Designed a cloud cost optimization strategy, reducing annual AWS costs by 25%.</li>
+              <li>Established a GitHub Actions CI/CD pipeline replacing TeamCity, decreasing build and delivery time by 40%.</li>
+              <li>Optimized an existing Lambda function, reducing average invocation time by 40%.</li>
+              <li>Implemented multi-channel alerting (Microsoft Teams, email), improving incident discovery and diagnosis from hours to 30 minutes.</li>
+              <li>Implemented a multi-layer security architecture with IAM policies.</li>
+            </ul>
+            <ul class="chips chips-sm">
+              <li>Python</li><li>AWS Lambda</li><li>Terraform</li><li>GitHub Actions</li><li>Docker</li><li>Jinja2</li><li>Active Directory / LDAP</li><li>Microsoft Teams</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-index">04</span>
+              <div>
+                <h3>Dynamic UI Framework &amp; Schema-Driven API Gateway</h3>
+                <p class="project-meta">Lead Software Engineer / Software Architect · Jan 2024 – Sep 2025</p>
+              </div>
+            </div>
+            <p class="project-desc">
+              An innovative schema-driven UI–API framework establishing a unified abstraction layer between
+              microservices and frontend applications. Declarative schemas define both UI structure and
+              datasource/API contracts, enabling automatic UI generation from API specifications.
+            </p>
+            <ul class="achievements">
+              <li>Designed UI/API schemas defining contracts for both the UI layer and downstream APIs.</li>
+              <li>Architected a schema-driven UI framework eliminating synchronization bugs caused by API contract changes; reduced feature development time by 50%.</li>
+              <li>Implemented an intelligent caching strategy across schema, component and data layers, reducing API calls by 65%.</li>
+              <li>Enabled testing without a live downstream service and documented guidance for the team, speeding up the testing cycle.</li>
+              <li>Implemented a schema versioning and migration framework, enabling backward-compatible API evolution with zero breaking changes.</li>
+            </ul>
+            <ul class="chips chips-sm">
+              <li>.NET</li><li>React</li><li>Microservices</li><li>API Gateway</li><li>Caching</li><li>Schema versioning</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-index">05</span>
+              <div>
+                <h3>Enterprise Platform Database Migration: SQL Server to PostgreSQL</h3>
+                <p class="project-meta">Lead Software Engineer · Jan 2022 – Sep 2024</p>
+              </div>
+            </div>
+            <p class="project-desc">
+              A large-scale migration of mission-critical applications from Amazon RDS (SQL Server) to PostgreSQL
+              while maintaining 100% uptime and zero data loss — including refactoring backend .NET services to
+              leverage PostgreSQL's strengths.
+            </p>
+            <ul class="achievements">
+              <li>Architected a zero-downtime migration strategy using dual-database synchronization with real-time CDC, ensuring 100% uptime and zero data loss at cutover.</li>
+              <li>Achieved a 40% reduction in database licensing costs.</li>
+              <li>Refactored 150+ stored procedures from T-SQL to PL/pgSQL, improving query performance by 35%.</li>
+              <li>Optimized critical indexes, improving average query performance by 25%.</li>
+              <li>Set up real-time performance monitoring capturing slow queries and enabling continuous optimization.</li>
+            </ul>
+            <ul class="chips chips-sm">
+              <li>.NET</li><li>AWS RDS</li><li>PostgreSQL</li><li>SQL Server</li><li>CDC</li><li>PL/pgSQL</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-index">06</span>
+              <div>
+                <h3>FileSync Platform: Multi-Tenant Enterprise File Synchronization</h3>
+                <p class="project-meta">Lead Software Engineer / Software Architect · Jun 2021 – Sep 2022</p>
+              </div>
+            </div>
+            <p class="project-desc">
+              An enterprise-grade, multi-tenant file synchronization platform enabling real-time file and metadata
+              exchange across disparate content and asset management systems, including SharePoint Online, Asset Bank
+              and Kapost.
+            </p>
+            <ul class="achievements">
+              <li>Architected a scalable, modular microservices architecture using Domain-Driven Design, enabling new connectors without impacting existing services.</li>
+              <li>Designed a multi-connector integration framework with a pluggable connector architecture for rapid connector development.</li>
+              <li>Designed and implemented a REST API with OpenAPI/Swagger, supporting real-time webhooks, bulk operations and batch synchronization.</li>
+              <li>Developed SharePoint Online, AssetBank and Kapost connectors with OAuth 2.0, webhooks, metadata mapping and version history.</li>
+              <li>Engineered multi-tenant isolation using database row-level security and tenant context propagation, with zero cross-tenant data leakage.</li>
+            </ul>
+            <ul class="chips chips-sm">
+              <li>.NET</li><li>ASP.NET Core</li><li>AWS</li><li>PostgreSQL</li><li>Dapper</li><li>Docker</li><li>Angular</li><li>Swagger</li><li>OAuth 2.0</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-index">07</span>
+              <div>
+                <h3>Enterprise Analytics &amp; Data Warehouse Platform</h3>
+                <p class="project-meta">Lead Software Engineer · Jan 2020 – Jun 2021</p>
+              </div>
+            </div>
+            <p class="project-desc">
+              An enterprise report generation and analytics subsystem providing data analysis, aggregation and
+              visualization over large-scale datasets using a data warehouse architecture (Redshift / Snowflake).
+            </p>
+            <ul class="achievements">
+              <li>Implemented and updated data ingestion into the Snowflake database.</li>
+              <li>Designed a modular reporting and data querying system enabling dynamic report generation with extensible templates.</li>
+              <li>Optimized query performance, reducing average query time by 30%.</li>
+              <li>Optimized connection pooling, reducing connection overhead by 60% and improving application throughput by 25%.</li>
+              <li>Enabled self-service report creation, reducing time-to-report from weeks to minutes.</li>
+            </ul>
+            <ul class="chips chips-sm">
+              <li>.NET</li><li>AWS</li><li>Redshift</li><li>Snowflake</li><li>AngularJS</li><li>Angular</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-index">08</span>
+              <div>
+                <h3>Async Processing Engine Development</h3>
+                <p class="project-meta">Lead Software Engineer</p>
+              </div>
+            </div>
+            <p class="project-desc">
+              A refactoring and redesign initiative for the Async Processing Engine (APE), a distributed task
+              processing system handling asynchronous operations at scale — addressing performance bottlenecks,
+              improving fault tolerance and enabling horizontal scaling to support 10× throughput growth.
+            </p>
+            <ul class="achievements">
+              <li>Developed a core task scheduler and worker pool framework with customizable pools, workers and message transports.</li>
+              <li>Built monitoring and alerting for workers, minimizing effort required for issue analysis.</li>
+              <li>Improved worker performance and stability, reducing fault states to zero.</li>
+              <li>Automated alerting for queue depth, error-rate anomalies and worker health.</li>
+              <li>Built a real-time task monitoring dashboard showing processing rates, error rates and resource utilization.</li>
+            </ul>
+            <ul class="chips chips-sm">
+              <li>.NET</li><li>AWS</li><li>Distributed systems</li><li>Kibana</li><li>Performance testing</li><li>Monitoring</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Background -->
+    <section class="section section-alt" id="background" aria-labelledby="background-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Background</p>
+          <h2 id="background-title">Education &amp; beyond the keyboard</h2>
+        </div>
+        <div class="background-grid">
+          <article class="info-card reveal">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5 2.5 9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6.5 11v4.2c0 1.3 2.5 2.8 5.5 2.8s5.5-1.5 5.5-2.8V11M21.5 9v5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Education</h3>
+            <p class="info-title">Master's Degree in Computing Machines, Systems and Network</p>
+            <p class="info-sub">Belarusian State University of Informatics and Radioelectronics (BSUIR)</p>
+            <p class="info-meta">2008 – 2013</p>
+          </article>
+          <article class="info-card reveal">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 20.5s-7.5-4.7-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.5-7.5 10.2-7.5 10.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Hobbies &amp; interests</h3>
+            <p class="info-sub">When I'm away from the screen:</p>
+            <ul class="chips">
+              <li>Drawing</li><li>Playing musical instruments</li><li>Crafting</li><li>Reading</li><li>Cycling</li><li>Swimming</li><li>Coding</li><li>Clean architecture</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="section-kicker">Contact</p>
+            <h2 id="contact-title">Let's build something reliable together</h2>
+            <p>
+              I'm always happy to talk about architecture, .NET, cloud infrastructure, AI-augmented engineering —
+              or a challenging problem worth solving. Reach out by email or connect on LinkedIn.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:svirski.siarhei@gmail.com">
+              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              svirski.siarhei@gmail.com
+            </a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/sergey-katzuo-svirsky" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn-ghost" href="https://github.com/Katzuo" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="assets/Siarhei-Svirski-Resume.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Siarhei Svirski. Built as a static site for GitHub Pages.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
