@@ -929,6 +929,7 @@ p:last-child {
   flex-wrap: nowrap;
   gap: 0.35rem;
   margin-top: 0.85rem;
+  margin-bottom: 0.85rem;
   padding: 0.34rem 0.68rem;
   font: inherit;
   font-size: 0.8rem;
