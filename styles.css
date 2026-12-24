@@ -211,6 +211,10 @@ p:last-child {
   background: var(--surface-2);
 }
 
+.site-nav .nav-resume {
+  display: none;
+}
+
 .header-actions {
   display: flex;
   align-items: center;
@@ -649,6 +653,98 @@ p:last-child {
   color: var(--muted);
 }
 
+/* ---------- Experience ---------- */
+
+.experience-card {
+  padding: 1.75rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.experience-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+}
+
+.experience-head h3 {
+  font-size: 1.15rem;
+}
+
+.experience-period {
+  color: var(--muted);
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.experience-role {
+  margin: 0.2rem 0 1rem;
+  color: var(--text-soft);
+  font-weight: 600;
+}
+
+.experience-role span {
+  white-space: nowrap;
+}
+
+.experience-card > ul,
+.exp-engagement ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.experience-card > ul li,
+.exp-engagement ul li {
+  position: relative;
+  padding-left: 1.2rem;
+  color: var(--text-soft);
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.experience-card > ul li::before,
+.exp-engagement ul li::before {
+  content: "";
+  position: absolute;
+  left: 0.1rem;
+  top: 0.6em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.experience-engagements {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  display: grid;
+  gap: 1.1rem;
+}
+
+.exp-engagement h4 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.6rem;
+  align-items: baseline;
+  font-size: 0.98rem;
+  margin: 0 0 0.45rem;
+}
+
+.exp-engagement h4 span {
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
 /* ---------- Skills ---------- */
 
 .skills-grid {
@@ -817,7 +913,7 @@ p:last-child {
 
 .background-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
 }
 
@@ -1012,6 +1108,10 @@ p:last-child {
     grid-template-columns: 1fr;
     padding: 1.75rem;
   }
+
+  .background-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 760px) {
@@ -1056,6 +1156,15 @@ p:last-child {
 
   .site-nav a {
     padding: 0.65rem 0.75rem;
+  }
+
+  .site-nav .nav-resume {
+    display: block;
+    margin-top: 0.25rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border);
+    color: var(--accent);
+    font-weight: 600;
   }
 
   .brand-text {
