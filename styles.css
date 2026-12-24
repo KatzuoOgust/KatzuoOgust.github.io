@@ -693,6 +693,12 @@ p:last-child {
   border-radius: 8px;
 }
 
+.company-logo-wide {
+  padding: 2px;
+  background: #fff;
+  object-fit: contain;
+}
+
 .experience-head h3 {
   font-size: 1.15rem;
 }
