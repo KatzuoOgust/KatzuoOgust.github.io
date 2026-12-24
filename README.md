@@ -1,12 +1,12 @@
-# katzuo.github.io — Personal Portfolio
+# KatzuoOgust.github.io — Personal Portfolio
 
 Static, dependency-free portfolio site for **Siarhei Svirski** — Lead Software Engineer.
-Designed to be published directly as a GitHub Pages user site at `https://katzuo.github.io`.
+Published as a GitHub Pages user site at `https://katzuoogust.github.io`.
 
 ## Structure
 
 ```
-katzuo.github.io/
+KatzuoOgust.github.io/
 ├── index.html                          # Single-page portfolio (hero, about, skills, projects, background, contact)
 ├── styles.css                          # Theme-aware responsive styles (light/dark, system-font stack)
 ├── script.js                           # Theme toggle, mobile nav, scroll reveal, active nav highlighting
@@ -26,20 +26,13 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-## Publishing to GitHub Pages (when ready)
+## Publishing to GitHub Pages
 
-1. Create the repository `Katzuo/Katzuo.github.io` on GitHub (public).
-2. Add the remote and push:
+Repository: `KatzuoOgust/KatzuoOgust.github.io` (public, branch `main`, Pages source `/`).
 
-   ```bash
-   git remote add origin git@github.com:Katzuo/Katzuo.github.io.git
-   git push -u origin main
-   ```
+The site is live at `https://katzuoogust.github.io`.
 
-3. In **Settings → Pages**, choose *Deploy from a branch* → `main` → `/ (root)` and save.
-4. The site goes live at `https://katzuo.github.io` in a minute or two.
-
-> Note: this repository is currently committed locally only and has **not** been pushed.
+> Changes pushed to `main` deploy automatically through GitHub Pages.
 
 ## Editing content
 
