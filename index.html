@@ -308,7 +308,7 @@
           <p class="section-lead">Selected projects across enterprise modernization, cloud cost optimization, developer tooling, and AI-assisted delivery.</p>
         </div>
 
-        <div class="projects">
+        <div class="projects is-collapsed" id="projects-grid">
           <article class="project-card reveal">
             <div class="project-top">
               <span class="project-index">01</span>
@@ -528,6 +528,12 @@
               <li>.NET</li><li>AWS</li><li>Distributed systems</li><li>Kibana</li><li>Performance testing</li><li>Monitoring</li>
             </ul>
           </article>
+        </div>
+        <div class="projects-more">
+          <button class="btn btn-ghost projects-toggle" id="projects-toggle" type="button" aria-expanded="false" aria-controls="projects-grid">
+            <span class="toggle-label">Show all 9 projects</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
         </div>
       </div>
     </section>

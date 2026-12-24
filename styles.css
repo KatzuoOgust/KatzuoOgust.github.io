@@ -909,6 +909,28 @@ p:last-child {
   border-top: 1px solid var(--border);
 }
 
+.projects-more {
+  display: none;
+  justify-content: center;
+  margin-top: 1.75rem;
+}
+
+.js .projects-more {
+  display: flex;
+}
+
+.js .projects.is-collapsed .project-card:nth-child(n + 5) {
+  display: none;
+}
+
+.projects-toggle svg {
+  transition: transform 0.2s ease;
+}
+
+.projects-toggle[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
 /* ---------- Background ---------- */
 
 .background-grid {

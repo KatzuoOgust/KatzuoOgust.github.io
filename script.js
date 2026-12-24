@@ -95,6 +95,35 @@
     });
   }
 
+  /* Project list expand/collapse */
+  var projectsGrid = document.getElementById('projects-grid');
+  var projectsToggle = document.getElementById('projects-toggle');
+
+  if (projectsGrid && projectsToggle) {
+    var projectCards = projectsGrid.querySelectorAll('.project-card');
+    var extraProjectCards = projectsGrid.querySelectorAll('.project-card:nth-child(n + 5)');
+    var projectsToggleLabel = projectsToggle.querySelector('.toggle-label');
+
+    function setProjectsExpanded(expanded) {
+      projectsGrid.classList.toggle('is-collapsed', !expanded);
+      projectsToggle.setAttribute('aria-expanded', String(expanded));
+      if (projectsToggleLabel) {
+        projectsToggleLabel.textContent = expanded
+          ? 'Show fewer projects'
+          : 'Show all ' + projectCards.length + ' projects';
+      }
+      if (expanded) {
+        extraProjectCards.forEach(function (card) {
+          card.classList.add('is-visible');
+        });
+      }
+    }
+
+    projectsToggle.addEventListener('click', function () {
+      setProjectsExpanded(projectsToggle.getAttribute('aria-expanded') !== 'true');
+    });
+  }
+
   /* Active nav link highlighting */
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
   var sections = navLinks
