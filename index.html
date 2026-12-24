@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Siarhei Svirski — Lead Software Engineer &amp; Solution Architect</title>
-  <meta name="description" content="Portfolio of Siarhei Svirski, Lead Software Engineer and Solution Architect with 14 years of experience building scalable enterprise systems on .NET and AWS.">
+  <title>Siarhei Svirski — Lead Software Engineer</title>
+  <meta name="description" content="Portfolio of Siarhei Svirski, Lead Software Engineer with 14 years of experience building scalable enterprise systems on .NET and AWS.">
   <meta name="author" content="Siarhei Svirski">
   <meta name="theme-color" content="#0b1020">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Siarhei Svirski — Lead Software Engineer &amp; Solution Architect">
+  <meta property="og:title" content="Siarhei Svirski — Lead Software Engineer">
   <meta property="og:description" content="14 years of experience architecting, designing and delivering scalable enterprise solutions on .NET and AWS.">
   <meta property="og:image" content="assets/avatar.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -69,10 +69,10 @@
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Lead Software Engineer &amp; Solution Architect</p>
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Lead Software Engineer</p>
           <h1 id="hero-title">I'm <span class="gradient-text">Siarhei Svirski</span>,<br>building reliable, scalable enterprise systems.</h1>
           <p class="lead">
-            Lead Software Engineer and Solution Architect with 14 years of professional industry experience
+            Lead Software Engineer with 14 years of professional industry experience
             architecting, designing and delivering scalable enterprise solutions — with deep expertise in the
             .NET ecosystem, cloud infrastructure on AWS, and a strong passion for AI-augmented software development.
           </p>
@@ -124,9 +124,9 @@
       <div class="container">
         <ul class="stats" aria-label="Career highlights">
           <li><strong>14+</strong><span>Years in software engineering</span></li>
-          <li><strong>8</strong><span>Major enterprise projects delivered</span></li>
-          <li><strong>40%</strong><span>Faster build &amp; delivery with GitHub Actions</span></li>
+          <li><strong>9</strong><span>Major enterprise projects delivered</span></li>
           <li><strong>25%</strong><span>Annual AWS cost reduction</span></li>
+          <li><strong>4</strong><span>Internal tools in daily team use</span></li>
         </ul>
       </div>
     </section>
@@ -141,7 +141,7 @@
         <div class="about-grid">
           <div class="about-copy reveal">
             <p>
-              I'm a Lead Software Engineer and Solution Architect with <strong>14 years of professional industry
+              I'm a Lead Software Engineer with <strong>14 years of professional industry
               experience</strong> architecting, designing and delivering scalable enterprise solutions. I combine
               hands-on backend development and microservices architecture with cloud infrastructure such as AWS,
               complemented by full-stack experience.
@@ -235,7 +235,7 @@
         <div class="section-head reveal">
           <p class="section-kicker">Selected work</p>
           <h2 id="projects-title">Recent and major projects</h2>
-          <p class="section-lead">A selection of enterprise initiatives I've led and architected — from legacy modernization and cloud cost optimization to schema-driven UI frameworks and zero-downtime database migrations.</p>
+          <p class="section-lead">A few of the enterprise projects I've led: legacy modernization, internal dev tooling, cloud cost work, and a schema-driven UI framework.</p>
         </div>
 
         <div class="projects">
@@ -243,23 +243,46 @@
             <div class="project-top">
               <span class="project-index">01</span>
               <div>
+                <h3>AI-Assisted Delivery Workflow: Vulnerability Remediation &amp; Package Upgrades</h3>
+                <p class="project-meta">Lead Software Engineer · Aug 2026 – Present</p>
+              </div>
+            </div>
+            <p class="project-desc">
+              An initiative owning the spec-driven development (SDD) workflow used for security and dependency
+              maintenance across the main product repository and internal tooling repositories. Vulnerability fixes
+              and package upgrades are delivered with Claude Code driven by OpenSpec: each change starts from a
+              written spec, moves through phased implementation, and ends at defined review gates. The workflow is
+              evaluated phase by phase and the improvement opportunities it surfaces are folded back into the process
+              before the next cycle, rather than executed as a prescribed SDD package.
+            </p>
+            <ul class="achievements">
+              <li>Applied the SDD workflow to vulnerability fixes and package upgrades across the main product repo and internal tooling repos, working from Dependabot and CVE reports.</li>
+              <li>Evaluated the prescribed SDD phases against real remediation work — kept the phases that paid off and dropped ceremony that added no value.</li>
+              <li>Tracked where AI output drifted from spec (over-broad upgrades, incompatible package versions, missing security constraints) and turned each failure mode into a workflow change: non-goals and acceptance constraints in specs, a review checklist, and a per-phase definition of done.</li>
+            </ul>
+            <ul class="chips chips-sm">
+              <li>.NET</li><li>C#</li><li>GitHub Actions</li><li>Dependabot</li><li>Claude Code</li><li>Claude Skills</li><li>OpenSpec</li>
+            </ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-index">02</span>
+              <div>
                 <h3>Developer Productivity Toolkit <span class="badge">Internal initiative</span></h3>
                 <p class="project-meta">Lead Software Engineer · May 2026 – Present</p>
               </div>
             </div>
             <p class="project-desc">
-              A suite of lightweight productivity tools tailored to the day-to-day needs of the development team,
-              closing gaps left by standard tooling and streamlining personal workflows. The project pioneered an
-              AI-assisted workflow combining OpenSpec and Spec Kit for specification-driven design with Claude Code
-              as an AI coding partner.
+              Internal tools for the dev team — small utilities that fill gaps in our existing tooling and cut
+              down on repetitive work. It's also where I've been trying out a spec-first workflow: OpenSpec and
+              Spec Kit for specs, Claude Code for implementation.
             </p>
             <ul class="achievements">
-              <li>Identified recurring developer pain points and designed a set of lightweight productivity tools matching team needs.</li>
-              <li>Applied specification-driven development with OpenSpec and Spec Kit, turning each need into a clear spec before implementation.</li>
-              <li>Leveraged Claude Code as an AI pair programmer across design and implementation, markedly accelerating delivery.</li>
-              <li>Shipped 4 core tools — Python TUI applications and TypeScript/React tools — adopted by 3 developers in their daily workflows.</li>
-              <li>Created Claude skills for bash, Python and PowerShell scripting, codifying team-wide instructions for creation and validation.</li>
-              <li>Prototyped a RAG-based tool on OpenLLM with a lightweight model for AI-assisted work with local education materials (ongoing PoC).</li>
+              <li>Built 4 tools (Python TUIs and TypeScript/React utilities) that 3 developers now use daily; each one came from a recurring complaint in team chat or retros.</li>
+              <li>Wrote a short spec in OpenSpec / Spec Kit before each tool, which cut down rework and kept Claude Code's output close to what was asked.</li>
+              <li>Created shared Claude skills for Bash, Python and PowerShell that capture our team's rules for generating and validating scripts.</li>
+              <li>Prototyping a RAG tool on OpenLLM with a small local model to answer questions over internal learning materials.</li>
             </ul>
             <ul class="chips chips-sm">
               <li>Python</li><li>TUI</li><li>TypeScript</li><li>React</li><li>Claude Code</li><li>OpenSpec</li><li>Spec Kit</li><li>RAG</li>
@@ -268,23 +291,22 @@
 
           <article class="project-card reveal">
             <div class="project-top">
-              <span class="project-index">02</span>
+              <span class="project-index">03</span>
               <div>
                 <h3>Multi-Tenant SaaS Modernization: Intelligent Content Hub</h3>
                 <p class="project-meta">Lead Software Engineer · Jan 2026 – Present</p>
               </div>
             </div>
             <p class="project-desc">
-              A centralized, multi-tenant SaaS platform designed as an intelligent content hub and knowledge repository
-              for employees, partners and distributors — a comprehensive modernization of a legacy enterprise
-              application from .NET Framework 4.7.2 (ASP.NET MVC 5) to modern .NET 8.0.
+              Moving a legacy ASP.NET MVC 5 app (.NET Framework 4.7.2) to .NET 8 while turning it into a multi-tenant
+              SaaS content hub and knowledge repository for employees, partners and distributors.
             </p>
             <ul class="achievements">
-              <li>Migrated a legacy .NET Framework application to .NET 8 using a phased approach, ensuring zero disruption.</li>
-              <li>Reduced migration effort by delegating selected steps to Claude Code with Claude Skills and planning mode.</li>
-              <li>Redesigned and refactored legacy modules — including request pipelines — for compatibility with .NET 8 and modern NuGet packages.</li>
-              <li>Redesigned Terraform (IaC) modules, enabling cloud deployment of new .NET 8 services as part of the phased migration.</li>
-              <li>Expanded test coverage with unit tests, reducing manual QA effort and accelerating release cycles.</li>
+              <li>Migrating to .NET 8 in phases so existing tenants stay online throughout.</li>
+              <li>Handed mechanical refactors to Claude Code with Claude Skills and planning mode, which cut the time spent on those steps.</li>
+              <li>Reworked legacy modules, including the request pipeline, to run on .NET 8 and current NuGet packages.</li>
+              <li>Rewrote Terraform modules so the new .NET 8 services can deploy alongside the old app.</li>
+              <li>Added unit tests around migrated modules to reduce manual QA before releases.</li>
             </ul>
             <ul class="chips chips-sm">
               <li>.NET 8</li><li>.NET Framework</li><li>ASP.NET MVC 5</li><li>Terraform</li><li>AWS</li><li>GitHub Actions</li><li>Claude Code</li>
@@ -293,24 +315,24 @@
 
           <article class="project-card reveal">
             <div class="project-top">
-              <span class="project-index">03</span>
+              <span class="project-index">04</span>
               <div>
                 <h3>Administrative Automation &amp; Enterprise Monitoring Suite</h3>
                 <p class="project-meta">Lead Software Engineer / DevOps Engineer · Sep 2025 – Jan 2026</p>
               </div>
             </div>
             <p class="project-desc">
-              A suite of automation and monitoring solutions streamlining enterprise operations: identity lifecycle
-              management, infrastructure provisioning automation and real-time security event processing. Built on
-              AWS with a Python backend and Terraform, processing thousands of events daily with sub-second latency.
+              Automation and monitoring for enterprise operations: identity lifecycle management (AD/LDAP),
+              infrastructure provisioning and real-time security event processing. Python on AWS Lambda, provisioned
+              with Terraform, handling thousands of events a day with sub-second latency.
             </p>
             <ul class="achievements">
-              <li>Architected and designed operations automation and monitoring solutions using Terraform.</li>
-              <li>Designed a cloud cost optimization strategy, reducing annual AWS costs by 25%.</li>
-              <li>Established a GitHub Actions CI/CD pipeline replacing TeamCity, decreasing build and delivery time by 40%.</li>
-              <li>Optimized an existing Lambda function, reducing average invocation time by 40%.</li>
-              <li>Implemented multi-channel alerting (Microsoft Teams, email), improving incident discovery and diagnosis from hours to 30 minutes.</li>
-              <li>Implemented a multi-layer security architecture with IAM policies.</li>
+              <li>Cut annual AWS costs by 25% by finding idle resources and right-sizing what the automation actually needs.</li>
+              <li>Replaced TeamCity with GitHub Actions to meet enterprise CI requirements; builds and delivery now run through one pipeline.</li>
+              <li>Tuned an existing Lambda function's memory, timeout and batching settings to bring average invocation time down.</li>
+              <li>Built alerting to Microsoft Teams and email, so incidents reach the on-call person in minutes instead of waiting for someone to notice failures.</li>
+              <li>Implemented layered security with scoped IAM roles and policies for the automation.</li>
+              <li>Used GitHub Copilot for Python automation scripts and Terraform boilerplate to cut time on repetitive code.</li>
             </ul>
             <ul class="chips chips-sm">
               <li>Python</li><li>AWS Lambda</li><li>Terraform</li><li>GitHub Actions</li><li>Docker</li><li>Jinja2</li><li>Active Directory / LDAP</li><li>Microsoft Teams</li>
@@ -319,23 +341,23 @@
 
           <article class="project-card reveal">
             <div class="project-top">
-              <span class="project-index">04</span>
+              <span class="project-index">05</span>
               <div>
                 <h3>Dynamic UI Framework &amp; Schema-Driven API Gateway</h3>
                 <p class="project-meta">Lead Software Engineer / Software Architect · Jan 2024 – Sep 2025</p>
               </div>
             </div>
             <p class="project-desc">
-              An innovative schema-driven UI–API framework establishing a unified abstraction layer between
-              microservices and frontend applications. Declarative schemas define both UI structure and
-              datasource/API contracts, enabling automatic UI generation from API specifications.
+              A schema-driven UI/API framework: declarative schemas define both UI layout and datasource/API
+              contracts, and the frontend is generated from them. Built to stop UI and backend contracts from
+              drifting apart.
             </p>
             <ul class="achievements">
-              <li>Designed UI/API schemas defining contracts for both the UI layer and downstream APIs.</li>
-              <li>Architected a schema-driven UI framework eliminating synchronization bugs caused by API contract changes; reduced feature development time by 50%.</li>
-              <li>Implemented an intelligent caching strategy across schema, component and data layers, reducing API calls by 65%.</li>
-              <li>Enabled testing without a live downstream service and documented guidance for the team, speeding up the testing cycle.</li>
-              <li>Implemented a schema versioning and migration framework, enabling backward-compatible API evolution with zero breaking changes.</li>
+              <li>Designed the schema format that defines contracts for both the UI layer and downstream APIs.</li>
+              <li>Built the framework that generates UI from those schemas, which removed sync bugs when API contracts change; feature development time dropped by 50%.</li>
+              <li>Added caching at the schema, component and data layers to cut down repeated API calls.</li>
+              <li>Enabled local testing without a live downstream service and wrote setup docs for the team.</li>
+              <li>Added schema versioning and migration support so API changes stay backward-compatible for existing consumers.</li>
             </ul>
             <ul class="chips chips-sm">
               <li>.NET</li><li>React</li><li>Microservices</li><li>API Gateway</li><li>Caching</li><li>Schema versioning</li>
@@ -344,23 +366,22 @@
 
           <article class="project-card reveal">
             <div class="project-top">
-              <span class="project-index">05</span>
+              <span class="project-index">06</span>
               <div>
                 <h3>Enterprise Platform Database Migration: SQL Server to PostgreSQL</h3>
                 <p class="project-meta">Lead Software Engineer · Jan 2022 – Sep 2024</p>
               </div>
             </div>
             <p class="project-desc">
-              A large-scale migration of mission-critical applications from Amazon RDS (SQL Server) to PostgreSQL
-              while maintaining 100% uptime and zero data loss — including refactoring backend .NET services to
-              leverage PostgreSQL's strengths.
+              Moved production applications from Amazon RDS for SQL Server to PostgreSQL with no downtime and
+              no data loss, and reworked the .NET services to use PostgreSQL properly.
             </p>
             <ul class="achievements">
-              <li>Architected a zero-downtime migration strategy using dual-database synchronization with real-time CDC, ensuring 100% uptime and zero data loss at cutover.</li>
-              <li>Achieved a 40% reduction in database licensing costs.</li>
-              <li>Refactored 150+ stored procedures from T-SQL to PL/pgSQL, improving query performance by 35%.</li>
-              <li>Optimized critical indexes, improving average query performance by 25%.</li>
-              <li>Set up real-time performance monitoring capturing slow queries and enabling continuous optimization.</li>
+              <li>Ran SQL Server and PostgreSQL side by side with real-time CDC replication, then switched over with 100% uptime and no data loss.</li>
+              <li>Refactored 150+ stored procedures from T-SQL to PL/pgSQL and adjusted the .NET data access code for PostgreSQL.</li>
+              <li>Reviewed slow queries and tuned critical indexes; average query time improved as a result.</li>
+              <li>Reduced database licensing costs by 40%.</li>
+              <li>Set up real-time performance monitoring that captures slow queries for ongoing tuning.</li>
             </ul>
             <ul class="chips chips-sm">
               <li>.NET</li><li>AWS RDS</li><li>PostgreSQL</li><li>SQL Server</li><li>CDC</li><li>PL/pgSQL</li>
@@ -369,23 +390,21 @@
 
           <article class="project-card reveal">
             <div class="project-top">
-              <span class="project-index">06</span>
+              <span class="project-index">07</span>
               <div>
                 <h3>FileSync Platform: Multi-Tenant Enterprise File Synchronization</h3>
                 <p class="project-meta">Lead Software Engineer / Software Architect · Jun 2021 – Sep 2022</p>
               </div>
             </div>
             <p class="project-desc">
-              An enterprise-grade, multi-tenant file synchronization platform enabling real-time file and metadata
-              exchange across disparate content and asset management systems, including SharePoint Online, Asset Bank
-              and Kapost.
+              Multi-tenant file synchronization platform connecting SharePoint Online, Asset Bank and Kapost so files
+              and metadata stay in sync across systems. Uses OAuth 2.0, webhooks and per-tenant isolation.
             </p>
             <ul class="achievements">
-              <li>Architected a scalable, modular microservices architecture using Domain-Driven Design, enabling new connectors without impacting existing services.</li>
-              <li>Designed a multi-connector integration framework with a pluggable connector architecture for rapid connector development.</li>
-              <li>Designed and implemented a REST API with OpenAPI/Swagger, supporting real-time webhooks, bulk operations and batch synchronization.</li>
-              <li>Developed SharePoint Online, AssetBank and Kapost connectors with OAuth 2.0, webhooks, metadata mapping and version history.</li>
-              <li>Engineered multi-tenant isolation using database row-level security and tenant context propagation, with zero cross-tenant data leakage.</li>
+              <li>Split the platform into services along DDD boundaries so new connectors can be added without touching existing services.</li>
+              <li>Built a pluggable connector framework and wrote the SharePoint Online, Asset Bank and Kapost connectors with OAuth 2.0, webhooks, metadata mapping and version history.</li>
+              <li>Designed the REST API with OpenAPI/Swagger, including real-time webhooks, bulk operations and batch sync.</li>
+              <li>Implemented tenant isolation with PostgreSQL row-level security and tenant context propagation, and added tests to check for cross-tenant leaks.</li>
             </ul>
             <ul class="chips chips-sm">
               <li>.NET</li><li>ASP.NET Core</li><li>AWS</li><li>PostgreSQL</li><li>Dapper</li><li>Docker</li><li>Angular</li><li>Swagger</li><li>OAuth 2.0</li>
@@ -394,22 +413,22 @@
 
           <article class="project-card reveal">
             <div class="project-top">
-              <span class="project-index">07</span>
+              <span class="project-index">08</span>
               <div>
                 <h3>Enterprise Analytics &amp; Data Warehouse Platform</h3>
                 <p class="project-meta">Lead Software Engineer · Jan 2020 – Jun 2021</p>
               </div>
             </div>
             <p class="project-desc">
-              An enterprise report generation and analytics subsystem providing data analysis, aggregation and
-              visualization over large-scale datasets using a data warehouse architecture (Redshift / Snowflake).
+              Reporting and analytics subsystem for large datasets on Redshift and Snowflake, with dynamic report
+              generation, data aggregation and visualization for business users.
             </p>
             <ul class="achievements">
-              <li>Implemented and updated data ingestion into the Snowflake database.</li>
-              <li>Designed a modular reporting and data querying system enabling dynamic report generation with extensible templates.</li>
-              <li>Optimized query performance, reducing average query time by 30%.</li>
-              <li>Optimized connection pooling, reducing connection overhead by 60% and improving application throughput by 25%.</li>
-              <li>Enabled self-service report creation, reducing time-to-report from weeks to minutes.</li>
+              <li>Built and maintained data ingestion into Snowflake.</li>
+              <li>Designed a modular reporting and query layer with extensible templates, so new report types don't require rewriting existing queries.</li>
+              <li>Tuned queries and reduced average query time by 30%.</li>
+              <li>Added connection pooling in the .NET data layer to cut connection overhead.</li>
+              <li>Enabled self-service report creation so business users could build reports without filing an IT ticket.</li>
             </ul>
             <ul class="chips chips-sm">
               <li>.NET</li><li>AWS</li><li>Redshift</li><li>Snowflake</li><li>AngularJS</li><li>Angular</li>
@@ -418,23 +437,22 @@
 
           <article class="project-card reveal">
             <div class="project-top">
-              <span class="project-index">08</span>
+              <span class="project-index">09</span>
               <div>
                 <h3>Async Processing Engine Development</h3>
                 <p class="project-meta">Lead Software Engineer</p>
               </div>
             </div>
             <p class="project-desc">
-              A refactoring and redesign initiative for the Async Processing Engine (APE), a distributed task
-              processing system handling asynchronous operations at scale — addressing performance bottlenecks,
-              improving fault tolerance and enabling horizontal scaling to support 10× throughput growth.
+              Refactor of the Async Processing Engine (APE), a distributed task processor. Focused on throughput,
+              worker stability and fault tolerance, with a redesign to scale horizontally for 10× throughput growth.
             </p>
             <ul class="achievements">
-              <li>Developed a core task scheduler and worker pool framework with customizable pools, workers and message transports.</li>
-              <li>Built monitoring and alerting for workers, minimizing effort required for issue analysis.</li>
-              <li>Improved worker performance and stability, reducing fault states to zero.</li>
-              <li>Automated alerting for queue depth, error-rate anomalies and worker health.</li>
-              <li>Built a real-time task monitoring dashboard showing processing rates, error rates and resource utilization.</li>
+              <li>Built the core scheduler and worker pool framework, with configurable pools, workers and message transports.</li>
+              <li>Added per-worker monitoring and alerting so issues can be traced from dashboards instead of log digging.</li>
+              <li>Fixed worker stability and performance issues; fault states dropped to zero in production.</li>
+              <li>Added alerts for queue depth, error-rate anomalies and worker health.</li>
+              <li>Built a real-time dashboard for processing rates, error rates and resource utilization.</li>
             </ul>
             <ul class="chips chips-sm">
               <li>.NET</li><li>AWS</li><li>Distributed systems</li><li>Kibana</li><li>Performance testing</li><li>Monitoring</li>

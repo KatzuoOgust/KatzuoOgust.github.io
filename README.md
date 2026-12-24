@@ -1,6 +1,6 @@
 # katzuo.github.io — Personal Portfolio
 
-Static, dependency-free portfolio site for **Siarhei Svirski** — Lead Software Engineer & Solution Architect.
+Static, dependency-free portfolio site for **Siarhei Svirski** — Lead Software Engineer.
 Designed to be published directly as a GitHub Pages user site at `https://katzuo.github.io`.
 
 ## Structure
