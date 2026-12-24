@@ -104,6 +104,34 @@
     var extraProjectCards = projectsGrid.querySelectorAll('.project-card:nth-child(n + 5)');
     var projectsToggleLabel = projectsToggle.querySelector('.toggle-label');
 
+    function addProjectDetailsToggle(card) {
+      var chips = card.querySelector('.chips');
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'project-toggle';
+      button.setAttribute('aria-expanded', 'false');
+      button.innerHTML =
+        '<span class="toggle-label">Show details</span>' +
+        '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">' +
+        '<path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>' +
+        '</svg>';
+
+      button.addEventListener('click', function () {
+        var expanding = card.classList.contains('is-compact');
+        card.classList.toggle('is-compact', !expanding);
+        button.setAttribute('aria-expanded', String(expanding));
+        button.querySelector('.toggle-label').textContent = expanding ? 'Hide details' : 'Show details';
+      });
+
+      if (chips) {
+        card.insertBefore(button, chips);
+      } else {
+        card.appendChild(button);
+      }
+    }
+
+    projectCards.forEach(addProjectDetailsToggle);
+
     function setProjectsExpanded(expanded) {
       projectsGrid.classList.toggle('is-collapsed', !expanded);
       projectsToggle.setAttribute('aria-expanded', String(expanded));
