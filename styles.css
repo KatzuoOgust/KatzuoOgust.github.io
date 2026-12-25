@@ -469,43 +469,6 @@ p:last-child {
   background: var(--surface-2);
 }
 
-.float-card {
-  position: absolute;
-  display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
-  padding: 0.6rem 0.85rem;
-  border-radius: 13px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow);
-  font-size: 0.82rem;
-  line-height: 1.35;
-}
-
-.float-card strong {
-  color: var(--text);
-  font-size: 0.86rem;
-}
-
-.float-label {
-  color: var(--muted);
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-weight: 600;
-}
-
-.float-card-1 {
-  top: 8%;
-  left: -2%;
-}
-
-.float-card-2 {
-  bottom: 6%;
-  right: -4%;
-}
-
 .stats {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -578,10 +541,7 @@ p:last-child {
 /* ---------- About ---------- */
 
 .about-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.9fr);
-  gap: 2.5rem;
-  align-items: start;
+  max-width: 760px;
 }
 
 .about-copy p {
@@ -590,67 +550,6 @@ p:last-child {
 
 .about-copy strong {
   color: var(--text);
-}
-
-.about-card {
-  padding: 1.5rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-sm);
-}
-
-.about-card h3 {
-  font-size: 1rem;
-  margin-bottom: 0.9rem;
-}
-
-.competency-list {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 1.25rem;
-  display: grid;
-  gap: 0.55rem;
-}
-
-.competency-list li {
-  position: relative;
-  padding-left: 1.35rem;
-  color: var(--text-soft);
-  font-size: 0.94rem;
-}
-
-.competency-list li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.55em;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-}
-
-.mini-facts {
-  display: grid;
-  gap: 0.7rem;
-  padding-top: 1.1rem;
-  border-top: 1px solid var(--border);
-  font-size: 0.9rem;
-}
-
-.mini-facts div {
-  display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
-}
-
-.mini-label {
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
 }
 
 /* ---------- Experience ---------- */
@@ -1190,22 +1089,11 @@ p:last-child {
     width: 220px;
   }
 
-  .float-card-1 {
-    left: 6%;
-    top: 2%;
-  }
-
-  .float-card-2 {
-    right: 4%;
-    bottom: 0;
-  }
-
   .stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .about-grid {
-    grid-template-columns: 1fr;
     gap: 1.75rem;
   }
 
@@ -1312,15 +1200,6 @@ p:last-child {
 
   .stats strong {
     font-size: 1.35rem;
-  }
-
-  .float-card {
-    font-size: 0.74rem;
-    padding: 0.45rem 0.65rem;
-  }
-
-  .float-card strong {
-    font-size: 0.78rem;
   }
 
   .project-card,
